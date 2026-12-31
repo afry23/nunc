@@ -43,10 +43,10 @@
     "@types/react": "^19.1.8",
     "@types/react-dom": "^19.1.6",
     "@vitejs/plugin-react": "^6.2.1",
-    "@wdio/cli": "^10.2.0",
-    "@wdio/cucumber-framework": "^10.2.0",
+    "@wdio/cli": "^10.3.0",
+    "@wdio/cucumber-framework": "^10.3.0",
     "@wdio/globals": "^10.2.0",
-    "@wdio/local-runner": "^10.2.0",
+    "@wdio/local-runner": "^10.3.0",
     "@wdio/spec-reporter": "^10.2.0",
     "eslint": "^10.14.0",
     "eslint-config-prettier": "^10.1.8",
@@ -61,7 +61,7 @@
     "typescript-eslint": "^8.72.1",
     "vite": "^8.3.6",
     "vitest": "^5.1.0",
-    "webdriverio": "^10.0.2"
+    "webdriverio": "^10.3.0"
   },
   "overrides": {
     "@cucumber/messages": {
